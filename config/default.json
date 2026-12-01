@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "sampling": {
+    "auditSampleSeconds": 2,
+    "monitorIntervalSeconds": 5,
+    "defaultMonitorDurationSeconds": 300,
+    "topProcesses": 15
+  },
+  "thresholds": {
+    "cpuReviewPercent": 30,
+    "memoryReviewPercent": 85,
+    "availableMemoryReviewMB": 1536,
+    "startupEntriesReviewCount": 8,
+    "diskFreeReviewPercent": 15
+  },
+  "safety": {
+    "mode": "readOnly",
+    "disableServices": false,
+    "modifyRegistry": false,
+    "changePowerPlan": false,
+    "stopProcesses": false,
+    "disablePageFile": false
+  }
+}
